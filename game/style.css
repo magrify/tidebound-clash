@@ -1,0 +1,5 @@
+html, body { margin: 0; padding: 0; background: #10131f; }
+body { font-family: Verdana, Geneva, sans-serif; color: #e8ecf4; }
+#stage-wrap { max-width: 960px; margin: 18px auto; padding: 0 10px; }
+#game-canvas { display: block; width: 100%; height: auto; background: #1b2340; border: 3px solid #39406b; border-radius: 6px; }
+#hint { text-align: center; font-size: 13px; color: #9aa5c4; }
